@@ -1,7 +1,7 @@
 export default {
-  mode: "development",
-  entry: "./src/index.html",
-  devtool: "eval-source-map",
+  entry: {
+    app: "./src/index.html",
+  },
   output: {
     clean: true,
   },
